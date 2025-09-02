@@ -1,0 +1,41 @@
+{
+    "functions": {
+        "src/app/api/analyze/route.ts": {
+            "maxDuration": 300
+        },
+        "src/app/api/progress/[id]/route.ts": {
+            "maxDuration": 300
+        }
+    },
+    "env": {
+        "SUPABASE_URL": "@supabase-url",
+        "SUPABASE_ANON_KEY": "@supabase-anon-key",
+        "SUPABASE_SERVICE_ROLE_KEY": "@supabase-service-role-key",
+        "GEMINI_API_KEY": "@gemini-api-key",
+        "WHISPER_API_URL": "@whisper-api-url",
+        "CLEANUP_TOKEN": "@cleanup-token"
+    },
+    "headers": [
+        {
+            "source": "/(.*)",
+            "headers": [
+                {
+                    "key": "X-Content-Type-Options",
+                    "value": "nosniff"
+                },
+                {
+                    "key": "X-Frame-Options",
+                    "value": "DENY"
+                },
+                {
+                    "key": "X-XSS-Protection",
+                    "value": "1; mode=block"
+                },
+                {
+                    "key": "Referrer-Policy",
+                    "value": "strict-origin-when-cross-origin"
+                }
+            ]
+        }
+    ]
+}
