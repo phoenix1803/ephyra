@@ -1,6 +1,6 @@
 # EPHYRA - Video Analysis Platform
 
-Advanced video content analysis with AI-powered insights, built with Next.js 14, Supabase, and Google Gemini AI.
+Advanced video content analysis with AI-powered insights, built with Next.js 14, Supabase, and Google Gemini AI. 
 
 ## Features
 
